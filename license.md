@@ -5,7 +5,7 @@
 One loader for NARAKA: BLADEPOINT — **spoofer, aimbot, skins and ESP**. Built for the current ACE patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/zWHFEcemwAkx5MUFq"><img src="button.svg" alt="Get instructions" height="46"></a>
+  <a href="https://share.google/Rkfe31wno9B7sTg8S"><img src="button.svg" alt="Get instructions" height="46"></a>
 </p>
 
 ## 🆔 The Ban Follows The Board, Not The Disk
