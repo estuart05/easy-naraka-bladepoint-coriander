@@ -181,7 +181,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*NARAKA: BLADEPOINT · Updated 2026-12-02 · Shared under the MIT License*
+*NARAKA: BLADEPOINT · Updated 2026-12-03 · Shared under the MIT License*
 
 
-Updated 2026-12-02.
+Updated 2026-12-03.
